@@ -1,0 +1,40 @@
+/* Estilos base y colores de toda la app */
+:root {
+  --fondo: #f3f5fa;
+  --blanco: #ffffff;
+  --texto: #1f2937;
+  --texto-suave: #6b7280;
+  --borde: #e5e7eb;
+  --principal: #4f46e5;
+  --principal-suave: #eef2ff;
+  --lateral: #1e1b4b;
+  --verde: #059669;
+  --rojo: #dc2626;
+  --sombra: 0 1px 3px rgba(0, 0, 0, 0.06), 0 6px 16px rgba(0, 0, 0, 0.05);
+
+  font-family: system-ui, 'Segoe UI', Roboto, sans-serif;
+  font-size: 16px;
+  line-height: 1.5;
+  color: var(--texto);
+  background: var(--fondo);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+h1,
+h2,
+p {
+  margin: 0;
+}
+
+button,
+input,
+select {
+  font: inherit;
+}

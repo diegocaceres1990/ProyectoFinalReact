@@ -1,0 +1,392 @@
+/* Estructura: menu lateral fijo y contenido a la derecha */
+.app {
+  display: flex;
+  min-height: 100vh;
+}
+
+.lateral {
+  width: 230px;
+  flex-shrink: 0;
+  padding: 24px 16px;
+  background: var(--lateral);
+  color: #e0e7ff;
+}
+
+.marca {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 32px;
+  padding: 0 8px;
+}
+
+.marca-logo {
+  display: grid;
+  place-items: center;
+  width: 38px;
+  height: 38px;
+  border-radius: 10px;
+  background: var(--principal);
+  color: white;
+  font-weight: 700;
+}
+
+.marca-nombre {
+  font-size: 20px;
+  font-weight: 700;
+  color: white;
+}
+
+/* Menu */
+.menu {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.menu-boton {
+  padding: 10px 14px;
+  border: none;
+  border-radius: 8px;
+  background: transparent;
+  color: #c7d2fe;
+  text-align: left;
+  cursor: pointer;
+}
+
+.menu-boton:hover {
+  background: rgba(255, 255, 255, 0.08);
+}
+
+.menu-boton.activo {
+  background: var(--principal);
+  color: white;
+  font-weight: 600;
+}
+
+/* Contenido */
+.contenido {
+  flex: 1;
+  padding: 32px 40px;
+}
+
+.encabezado {
+  margin-bottom: 24px;
+}
+
+.encabezado h1 {
+  font-size: 28px;
+}
+
+.encabezado p {
+  color: var(--texto-suave);
+}
+
+/* Indicadores del resumen */
+.indicadores {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.indicador {
+  padding: 20px;
+  border-radius: 14px;
+  background: var(--blanco);
+  box-shadow: var(--sombra);
+  border-top: 4px solid var(--principal);
+}
+
+.indicador-destacado {
+  background: var(--principal);
+  color: white;
+}
+
+.indicador-titulo {
+  font-size: 14px;
+  font-weight: 600;
+  opacity: 0.8;
+}
+
+.indicador-valor {
+  margin: 6px 0;
+  font-size: 30px;
+  font-weight: 700;
+}
+
+.indicador-nota {
+  font-size: 13px;
+  opacity: 0.7;
+}
+
+/* Columnas: en las secciones el formulario va angosto a la izquierda */
+.columnas {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+  align-items: start;
+}
+
+.columnas-form {
+  grid-template-columns: 340px 1fr;
+}
+
+.pila {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+/* Panel */
+.panel {
+  border-radius: 14px;
+  background: var(--blanco);
+  box-shadow: var(--sombra);
+  overflow: hidden;
+}
+
+.panel-titulo {
+  padding: 16px 20px;
+  border-bottom: 1px solid var(--borde);
+}
+
+.panel-titulo h2 {
+  font-size: 17px;
+}
+
+.panel-cuerpo {
+  padding: 16px 20px;
+}
+
+.panel-pie {
+  padding: 12px 20px;
+  border-top: 1px solid var(--borde);
+  background: #fafafa;
+  color: var(--texto-suave);
+  font-size: 13px;
+}
+
+/* Formularios */
+.formulario {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.formulario label {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.formulario input,
+.formulario select {
+  padding: 10px 12px;
+  border: 1px solid var(--borde);
+  border-radius: 8px;
+  background: var(--blanco);
+  font-weight: 400;
+}
+
+.formulario input:focus,
+.formulario select:focus {
+  outline: 2px solid var(--principal);
+  border-color: transparent;
+}
+
+.error {
+  padding: 8px 12px;
+  border-radius: 8px;
+  background: #fef2f2;
+  color: var(--rojo);
+  font-size: 14px;
+}
+
+/* Botones */
+button {
+  padding: 7px 12px;
+  border: 1px solid var(--borde);
+  border-radius: 8px;
+  background: var(--blanco);
+  cursor: pointer;
+}
+
+button:hover {
+  border-color: var(--principal);
+}
+
+.boton-principal {
+  padding: 11px;
+  border: none;
+  background: var(--principal);
+  color: white;
+  font-weight: 600;
+}
+
+.boton-principal:hover {
+  background: #4338ca;
+}
+
+.boton-ganar {
+  border-color: #a7f3d0;
+  background: #ecfdf5;
+  color: var(--verde);
+}
+
+.boton-perder {
+  border-color: #fecaca;
+  background: #fef2f2;
+  color: var(--rojo);
+}
+
+.boton-borrar {
+  border: none;
+  background: transparent;
+  color: var(--texto-suave);
+  font-size: 13px;
+}
+
+.boton-borrar:hover {
+  color: var(--rojo);
+}
+
+/* Listas */
+.lista {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.lista-item {
+  padding: 12px 0;
+  border-bottom: 1px solid var(--borde);
+}
+
+.lista-item:last-child {
+  border-bottom: none;
+}
+
+.vacio {
+  padding: 16px 0;
+  color: var(--texto-suave);
+  text-align: center;
+}
+
+.fila {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+
+.fila strong,
+.fila small {
+  display: block;
+}
+
+.fila small {
+  color: var(--texto-suave);
+}
+
+.fila-acciones {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-shrink: 0;
+}
+
+.monto {
+  font-weight: 700;
+}
+
+.botones {
+  display: flex;
+  gap: 8px;
+  margin-top: 10px;
+}
+
+.botones button {
+  font-size: 14px;
+}
+
+.check {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  cursor: pointer;
+}
+
+.check input {
+  margin-top: 4px;
+  width: 17px;
+  height: 17px;
+  accent-color: var(--principal);
+}
+
+.tarea-hecha strong {
+  text-decoration: line-through;
+  color: var(--texto-suave);
+}
+
+/* Etiquetas de estado */
+.etiqueta {
+  padding: 3px 10px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.etiqueta-azul {
+  background: #dbeafe;
+  color: #1d4ed8;
+}
+
+.etiqueta-verde {
+  background: #d1fae5;
+  color: #047857;
+}
+
+.etiqueta-rojo {
+  background: #fee2e2;
+  color: #b91c1c;
+}
+
+.etiqueta-amarillo {
+  background: #fef3c7;
+  color: #b45309;
+}
+
+.etiqueta-gris {
+  background: #f3f4f6;
+  color: #4b5563;
+}
+
+/* Pantallas angostas: todo en una columna */
+@media (max-width: 900px) {
+  .app {
+    flex-direction: column;
+  }
+
+  .lateral {
+    width: 100%;
+  }
+
+  .menu {
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+
+  .contenido {
+    padding: 20px;
+  }
+
+  .indicadores,
+  .columnas,
+  .columnas-form {
+    grid-template-columns: 1fr;
+  }
+}
